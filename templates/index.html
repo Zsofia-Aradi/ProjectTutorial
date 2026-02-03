@@ -7,8 +7,8 @@
 <body>
     <h1>Super Basic Flask Math</h1>
 
-    <form method="Post">
-        <label>Operations:</label>
+    <form method="POST">
+        <label>Operation:</label>
         <select name="op">
             <option value="add">add (a + b + c)</option>
             <option value="subtract">subtract (a - b - c)</option>
@@ -19,15 +19,15 @@
         <label>a:</label>
         <input name="a" type="text" />
 
-         <label>b:</label>
+        <label>b:</label>
         <input name="b" type="text" />
 
-         <label>c:</label>
+        <label>c:</label>
         <input name="c" type="text" />
 
         <br><br>
 
-        <button type="submit">Calculate</button>#
+        <button type="submit">Calculate</button>
     </form>
 
     <hr>
@@ -36,9 +36,9 @@
         <p style="color:red;">{{ error }}</p>
     {% endif %}
 
-    {% if result is not none %}}
+    {% if result is not none %}
         <p><strong>Result:</strong> {{ result }}</p>
-    {% endif %}}
+    {% endif %}
 
 </body>
 </html>

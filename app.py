@@ -1,7 +1,5 @@
-from enum import nonmember
-from symtable import Function
-
-from flask import flask, render_template, request
+from flask import Flask, render_template, request
+from mymath import add, subtract, multiply, divide
 
 app = Flask(__name__)
 
@@ -32,14 +30,14 @@ def home():
                     result = divide(a, b, c)
             elif op == 'power':
                 result = pow(a, b)
-            elif op = 'mod':
+            elif op == 'mod':
                 result = mod(a, b)
             else:
                 error = 'unknown operation'
         except Exception:
             error = 'Please enter valid numbers'
 
-    return render_template( template(template_name_or_list 'index.html', result=result, error=error)
+    return render_template('index.html', result=result, error=error)
 
 if __name__ == '__main__':
     app.run(debug=True)
